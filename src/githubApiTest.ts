@@ -1,5 +1,5 @@
 import { Octokit } from "@octokit/rest";
-import simpleGit from "simple-git";
+import { simpleGit } from "simple-git";
 import { replaceStaleGates, replaceStaleConfigs } from "./utils/FileUtils";
 
 const octokit = new Octokit({
