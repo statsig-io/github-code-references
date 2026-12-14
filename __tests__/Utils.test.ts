@@ -1,5 +1,7 @@
 import Utils, { ParseTargetType } from "../src/utils/Utils";
 
+jest.mock("../src/utils/GithubUtils", () => ({ __esModule: true, default: {} }));
+
 describe("parseProjectData", () => {
   const sampleData = {
     projects: [
